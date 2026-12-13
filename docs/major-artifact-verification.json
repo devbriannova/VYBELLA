@@ -1,0 +1,21 @@
+{
+  "package": "social.vybella.vybella",
+  "version": "3.0.0",
+  "version_code": 4,
+  "size_bytes": 108022595,
+  "sha256": "50045cf647162aff4f5178a68326fe86bc6cfeb360ddae70ecef0694f5cdd0e0",
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64"
+  ],
+  "zip_integrity": "passed",
+  "signature_verified": true,
+  "same_signer_as_2_1_0": true,
+  "signing": "development/test certificate; not Play Store production signing",
+  "device_installation_and_startup_verified": false,
+  "email_inbox_delivery_verified": false,
+  "sms_handset_delivery_verified": false,
+  "google_end_to_end_device_verified": false,
+  "migration_008_live_deployed": false
+}

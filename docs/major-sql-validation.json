@@ -1,0 +1,67 @@
+[
+  {
+    "migration": "202612100001_schema.sql",
+    "applied": true
+  },
+  {
+    "migration": "202612100002_security.sql",
+    "applied": true
+  },
+  {
+    "migration": "202612100003_operations.sql",
+    "applied": true
+  },
+  {
+    "migration": "202612100004_administration.sql",
+    "applied": true
+  },
+  {
+    "migration": "202612100005_storage_realtime.sql",
+    "applied": true
+  },
+  {
+    "migration": "202612100006_workers.sql",
+    "applied": true
+  },
+  {
+    "migration": "202612110007_multimethod_auth.sql",
+    "applied": true
+  },
+  {
+    "migration": "202612130008_registration_and_stories.sql",
+    "applied": true
+  },
+  {
+    "security_checks": [
+      "unverified founder allowlist accounts are not provisioned",
+      "founder provisioning is idempotent with no duplicate audit entries",
+      "all public application tables have RLS enabled",
+      "client role escalation denied",
+      "client founder provisioning denied",
+      "ordinary admin RPC denied",
+      "unverified account mutations denied",
+      "private post read and interaction denied",
+      "private follow approval controls visibility",
+      "nonmember messages denied",
+      "administrator has no private chat bypass",
+      "founder 1 dashboard authorized and audit delete denied",
+      "founder 2 dashboard authorized and audit delete denied",
+      "all main read routes execute",
+      "owned registered upload allowed",
+      "foreign private media read/upload denied",
+      "private realtime channel membership checked",
+      "phone-only verified login retains same profile UUID and social access",
+      "previously provisioned founder retains administrator role with verified phone identity",
+      "neither email nor phone verification cannot obtain social access",
+      "verified phone without verified approved email cannot provision a founder",
+      "anonymous username endpoint exposes only availability and cannot finalize accounts",
+      "atomic registration uses existing profile and preserves UUID; private names persisted",
+      "underage and duplicate username rejected without partial profile updates",
+      "story tray returns viewer-specific segments and enforces server expiry",
+      "private stories unavailable to unauthorized users",
+      "registration migration does not alter founder roles or authentication records"
+    ],
+    "count": 27,
+    "scope": "local PostgreSQL; Supabase service schemas stubbed, no live deployment"
+  }
+]
