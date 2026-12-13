@@ -1,0 +1,22 @@
+{
+  "SUPABASE_URL": "https://YOUR_PROJECT.supabase.co",
+  "SUPABASE_PUBLISHABLE_KEY": "YOUR_PUBLIC_CLIENT_KEY",
+  "PUBLIC_URL": "",
+  "TERMS_URL": "",
+  "PRIVACY_URL": "",
+  "SUPPORT_EMAIL": "",
+  "AUTH_REDIRECT_URL": "social.vybella.vybella://auth-callback",
+  "ONESIGNAL_APP_ID": "",
+  "GOOGLE_WEB_CLIENT_ID": "",
+  "GOOGLE_IOS_CLIENT_ID": "",
+  "AUTH_QA_MODE": false,
+  "EMAIL_AUTH_VERIFIED": false,
+  "GOOGLE_ANDROID_VERIFIED": false,
+  "GOOGLE_IOS_VERIFIED": false,
+  "GOOGLE_WEB_VERIFIED": false,
+  "GOOGLE_DESKTOP_VERIFIED": false,
+  "PHONE_AUTH_VERIFIED": false,
+  "EMAIL_AUTH_ENABLED": true,
+  "PHONE_AUTH_ENABLED": false,
+  "GOOGLE_AUTH_ENABLED": false
+}

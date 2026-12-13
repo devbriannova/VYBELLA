@@ -1,0 +1,17 @@
+{
+  "SUPABASE_URL": "https://ypmgrpendelkgeadchwp.supabase.co",
+  "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_KtYEu9O0qy4-diJnQZrkmw_qCZgDxu9",
+  "GOOGLE_WEB_CLIENT_ID": "",
+  "GOOGLE_IOS_CLIENT_ID": "",
+  "AUTH_QA_MODE": false,
+  "EMAIL_AUTH_VERIFIED": false,
+  "GOOGLE_ANDROID_VERIFIED": false,
+  "GOOGLE_IOS_VERIFIED": false,
+  "GOOGLE_WEB_VERIFIED": false,
+  "GOOGLE_DESKTOP_VERIFIED": false,
+  "PHONE_AUTH_VERIFIED": false,
+  "AUTH_REDIRECT_URL": "social.vybella.vybella://auth-callback",
+  "EMAIL_AUTH_ENABLED": true,
+  "GOOGLE_AUTH_ENABLED": true,
+  "PHONE_AUTH_ENABLED": true
+}
